@@ -1,0 +1,103 @@
+/* ===== RESET & DASAR ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #f6f4ee; color: #222; line-height: 1.6; font-size: 15px; }
+h1, h2, h3 { font-family: 'Playfair Display', serif; font-weight: 400; line-height: 1.2; }
+h2 { font-size: 36px; margin-bottom: 12px; }
+h3 { font-size: 20px; margin-bottom: 8px; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+.container { max-width: 1100px; margin: 0 auto; padding: 60px 28px; }
+.label { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: #888; margin-bottom: 10px; }
+
+/* ===== HERO (foto gedung di bagian atas) ===== */
+.hero {
+  background: linear-gradient(rgba(20,25,30,.6), rgba(20,25,30,.6)), url(../img/gedung-tefa.jpg);
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 28px 40px;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero-besar { min-height: 580px; }
+.hero h1 { font-size: 46px; margin: 6px 0 14px; }
+.hero-besar h1 { font-size: 68px; }
+.hero .label { color: #ddd; margin-bottom: 0; }
+.logo { font-size: 13px; font-weight: 600; }
+.bulat { display: inline-block; width: 22px; height: 22px; border-radius: 50%; background: #2aa7c9; vertical-align: middle; margin-right: 8px; }
+.hero-isi { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 20px; }
+.hero-isi p { max-width: 480px; font-size: 14px; }
+.hero-bawah { display: flex; justify-content: space-between; border-top: 1px solid #999; padding-top: 12px; font-size: 11px; }
+
+/* ===== NAVBAR ===== */
+.navbar { background: #fff; border-bottom: 1px solid #ddd; }
+.navbar .isi { max-width: 1100px; margin: 0 auto; padding: 14px 28px; display: flex; justify-content: space-between; align-items: center; }
+.navbar b { display: block; font-size: 15px; }
+.navbar small { color: #777; font-size: 11px; }
+.navbar ul { display: flex; gap: 28px; font-size: 13px; }
+.navbar a.aktif { border-bottom: 2px solid #222; padding-bottom: 4px; }
+
+/* ===== TOMBOL ===== */
+.tombol { display: inline-block; background: #e8c15a; color: #222; padding: 11px 20px; border-radius: 3px; font-size: 13px; font-weight: 600; border: none; cursor: pointer; }
+.tombol-gelap { background: #555a5e; color: #fff; }
+.tautan { margin-left: 16px; font-size: 13px; text-decoration: underline; }
+
+/* ===== LAYOUT KOLOM ===== */
+.dua { display: flex; gap: 40px; align-items: center; }
+.tiga, .empat { display: flex; gap: 20px; }
+.dua > *, .tiga > *, .empat > * { flex: 1; }
+.kartu { background: #fff; border: 1px solid #e3e0d6; border-radius: 4px; padding: 20px; }
+.kartu img { width: 100%; height: 240px; object-fit: cover; margin-bottom: 14px; }
+.gelap { background: #5b5f62; color: #fff; }
+.gelap .label { color: #ccc; }
+.biru { background: #e8edf0; }
+.daftar li { border-bottom: 1px solid #888; padding: 14px 0; font-size: 14px; }
+.daftar b { color: #e8c15a; margin-right: 14px; }
+.angka { display: flex; gap: 40px; margin-top: 20px; }
+.angka b { display: block; font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 400; }
+.angka small { font-size: 11px; color: #888; }
+.peta { width: 100%; height: 300px; object-fit: cover; margin: 24px 0; border-radius: 4px; }
+.catatan { background: #e8edf0; padding: 12px 16px; font-size: 13px; margin-top: 24px; border-radius: 3px; }
+.abu { color: #666; font-size: 14px; }
+
+/* ===== ORGANISASI ===== */
+.ketua { width: 280px; margin: 0 auto; }
+.garis { width: 2px; height: 30px; background: #bbb; margin: 0 auto; }
+.garis-datar { border-top: 2px solid #bbb; margin: 0 12%; }
+.foto { height: 140px; background: #e5e9ec; border-radius: 3px; margin-bottom: 12px; display: flex; align-items: center; justify-content: center; color: #99a; font-size: 12px; }
+.tag { font-size: 10px; background: #e8edf0; padding: 3px 8px; border-radius: 3px; }
+.baris { padding: 14px 0; border-bottom: 1px solid #ddd; font-size: 14px; }
+
+/* ===== KEMITRAAN ===== */
+.alur { text-align: center; background: #e8edf0; }
+.kotak { background: #fff; padding: 12px; border-radius: 3px; font-size: 13px; }
+.kotak-gelap { background: #555a5e; color: #fff; }
+.nomor { display: inline-block; width: 28px; height: 28px; border-radius: 50%; background: #555a5e; color: #fff; text-align: center; line-height: 28px; font-size: 13px; margin-bottom: 10px; }
+.tahun { margin: 20px 0; }
+.tahun button { padding: 6px 14px; border: 1px solid #ccc; background: #fff; border-radius: 20px; cursor: pointer; margin-right: 6px; }
+.tahun .aktif { background: #555a5e; color: #fff; }
+
+/* ===== FORM (Kunjungan & Kontak) ===== */
+.form-layout { display: flex; gap: 28px; align-items: flex-start; }
+.form-layout form { flex: 2; }
+.samping { flex: 1; background: #e8edf0; padding: 24px; border-radius: 4px; font-size: 14px; }
+.samping p { margin-bottom: 14px; }
+.baris-form { display: flex; gap: 16px; }
+.baris-form label { flex: 1; }
+form h3 { margin: 6px 0 16px; }
+label { display: block; font-size: 12px; margin-bottom: 14px; }
+input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 3px; background: #f6f4ee; font-family: inherit; }
+textarea { height: 90px; }
+.cek input { width: auto; margin-right: 8px; }
+
+/* ===== FOOTER ===== */
+.footer { background: #5b5f62; color: #e8e8e8; font-size: 13px; }
+.footer .container { padding: 36px 28px; }
+.footer h4 { font-size: 18px; margin-bottom: 8px; }
+.footer h5 { font-size: 11px; letter-spacing: 1px; margin-bottom: 10px; }
+.footer li { margin-bottom: 6px; }
+.footer img { height: 90px; width: 100%; object-fit: cover; }
+.hak-cipta { text-align: center; font-size: 11px; padding: 14px; border-top: 1px solid #777; }
