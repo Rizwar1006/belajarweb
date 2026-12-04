@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Kalkulator</title>
+</head>
+<body>
+  <h2>Kalkulator Sederhana</h2>
+
+  <form action="kalkulator.php" method="post">
+    <label>Angka pertama:
+      <input type="number" name="angka1" step="any" required>
+    </label>
+    <br><br>
+
+    <label>Operator:
+      <select name="operator" required>
+        <option value="+">Tambah (+)</option>
+        <option value="-">Kurang (-)</option>
+        <option value="*">Kali (*)</option>
+        <option value="/">Bagi (/)</option>
+      </select>
+    </label>
+    <br><br>
+
+    <label>Angka kedua:
+      <input type="number" name="angka2" step="any" required>
+    </label>
+    <br><br>
+
+    <button type="submit">Hitung</button>
+  </form>
+</body>
+</html>

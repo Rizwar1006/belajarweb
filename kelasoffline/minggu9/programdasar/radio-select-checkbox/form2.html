@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Data Mahasiswa</title>
+</head>
+<body>
+  <h2>Form Data Mahasiswa</h2>
+
+  <form action="proses2.php" method="post">
+    <label>Nama: <input type="text" name="nama" required></label>
+    <br><br>
+
+    Jenis kelamin:
+    <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+    <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+    <br><br>
+
+    <label>Program studi:
+      <select name="prodi" required>
+        <option value="">-- Pilih --</option>
+        <option value="Informatika">Informatika</option>
+      </select>
+    </label>
+    <br><br>
+
+    Hobi:
+    <label><input type="checkbox" name="hobi[]" value="Coding"> Coding</label>
+    <label><input type="checkbox" name="hobi[]" value="Gaming"> Gaming</label>
+    <br><br>
+
+    <label><input type="checkbox" name="setuju" value="ya" required> Saya setuju dengan ketentuan</label>
+    <br><br>
+
+    <button type="submit">Kirim</button>
+  </form>
+</body>
+</html>

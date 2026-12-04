@@ -20,5 +20,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $hasil = ($b != 0) ? $a / $b : "Tidak bisa dibagi nol";
             break;
     }
+
+    echo '<p>Hasil: ' . htmlspecialchars((string) $hasil, ENT_QUOTES, 'UTF-8') . '</p>';
+    echo '<p><a href="form.html">Kembali ke kalkulator</a></p>';
 }
 ?>
